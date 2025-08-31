@@ -1,0 +1,6 @@
+Prompts Used
+
+1. "Write a conversational street interview script on AI’s role in student life."  
+2. "Rephrase the script to sound casual and realistic."  
+3. "Generate voices for interviewer and respondent lines using a free TTS tool (e.g., ElevenLabs, Play.ht)."  
+4. "Attempt lip-sync video using D-ID or HeyGen with free trial; if limited, fallback to audio + slides."  

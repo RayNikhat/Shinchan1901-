@@ -1,0 +1,19 @@
+AI Street Interview Script
+
+[Interviewer]: Hi there, can I ask you a quick question about AI?  
+[Respondent]: Sure, go ahead.  
+
+[Interviewer]: How is AI influencing student life at Syracuse?  
+[Respondent]: It’s making studying easier—tools like ChatGPT act like a digital study buddy.  
+
+[Interviewer]: Do you think it helps or distracts?  
+[Respondent]: Both. It helps with brainstorming and drafts, but it can also make people skip deeper thinking.  
+
+[Interviewer]: What about outside academics?  
+[Respondent]: Absolutely—it shapes TikTok feeds, resumes, even fitness tracking. AI is everywhere.  
+
+[Interviewer]: Are you worried about risks?  
+[Respondent]: Yes, especially misinformation and deep fakes. We need strong media literacy.  
+
+[Interviewer]: Thanks for sharing!  
+[Respondent]: Anytime.
